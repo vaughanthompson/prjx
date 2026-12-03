@@ -358,6 +358,9 @@
     justify-content: center;
     align-items: flex-start;
 }
+.positionTop {
+    background-position: center top;
+}
 /*
 @media screen and (max-width: 750px) {
     .setContentBG {
