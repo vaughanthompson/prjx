@@ -448,6 +448,13 @@
         padding-top: 5vh;
         padding-bottom: 5vh;
     }
+    .bannerInnerContent.noPadTop,
+    .bannerInnerContent.noPadBottom {
+        height: 75vh;
+    }
+    .bannerInnerContent.noPadTop.noPadBottom {
+        height: 80vh;
+    }
 
     .tileBanner .bannerInnerContent {
         height: 18vw;
